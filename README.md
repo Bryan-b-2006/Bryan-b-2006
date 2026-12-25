@@ -16,6 +16,9 @@ B.Tech CSIT · Symbiosis Skills & Professional University, Pune · Class of 2028
 
 ## Featured security work
 
+### [APK Analyzer](https://github.com/Bryan-b-2006/APK-Malware-Analysis)
+Android malware analysis platform. It combines threat intelligence, static code analysis, AI-assisted code review and an optional isolated sandbox into one evidence-backed report for each app. Team project.
+
 ### [VNC Data Exfiltration Detection](https://github.com/Team-Cyfer-Trace/VNC-Security-Data-Exfiltration-Detection-System)
 Detects and mitigates data theft over VNC sessions. Team project, winner at SIH 2025.
 
