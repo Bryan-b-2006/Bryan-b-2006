@@ -1,6 +1,6 @@
-# Bryan Binu
+# Hi, I'm Bryan 👋
 
-**Cybersecurity student building tools that detect attacks and web apps that are safe to use.**
+I'm studying cybersecurity, and most of what I've built is about catching attackers. My favourite kind of trap is a honeypot, a fake site that lets them poke around while it writes down everything they try. I usually build this stuff at hackathons with my team, [Cyfer Trace](https://github.com/Team-Cyfer-Trace).
 
 B.Tech CSIT · Symbiosis Skills & Professional University, Pune · Class of 2028
 
@@ -8,10 +8,11 @@ B.Tech CSIT · Symbiosis Skills & Professional University, Pune · Class of 2028
 
 ---
 
-## Highlights
+## Achievements
 
-- **Winner, Smart India Hackathon 2025** with [Team Cyfer Trace](https://github.com/Team-Cyfer-Trace)
-- **Award of Merit, HACK IITK 2025**
+- **1st Place, Smart India Hackathon 2025** · National level, NTRO problem statement (SIH25230)
+- **1st Place, Secure AI Software & Systems Hackathon 2026** · BITS Pilani, Goa Campus (DeceptIQ)
+- **Award of Merit, HACK IITK 2025** · IIT Kanpur
 
 ## Featured security work
 
@@ -25,7 +26,7 @@ A decoy web app that recognises 30+ attack patterns and shows them on a live ope
 Pulls indicators of compromise, malware details and TTPs out of security reports. Team project.
 
 ### [DeceptIQ](https://github.com/Team-Cyfer-Trace/DeceptIQ)
-Design for an AI-assisted honeypot layer on Wazuh SIEM. Team project.
+AI-powered honeypot deception platform that extends Wazuh SIEM. Team project, 1st place at BITS Goa.
 
 ## Other projects
 
